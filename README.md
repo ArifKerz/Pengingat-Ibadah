@@ -103,6 +103,8 @@ Notifikasi yang terdaftar bukan bukti sudah diterima/dibaca. Jadwal salat dapat 
 
 ## Dokumen dan referensi
 
+[Panduan alur kode dan arsitektur](docs/PANDUAN-ALUR-KODE-DAN-ARSITEKTUR.md) menjelaskan workflow, lokasi implementasi, serta langkah aman untuk mengganti tema/ikon dan memigrasikan database.
+
 [Workflow](../docs/workflow-aplikasi.html), [ADR awal](../docs/adr-arsitektur.html), [ADR backend REST 014](docs/ADR-014-rest-api-agenda.md), [ADR notifikasi/audio 015](docs/ADR-015-suara-pengingat-dan-ulangan.md), [panduan API/XAMPP](docs/API.md), [pratinjau desain](../docs/ui-preview.html), dan [catatan implementasi ADR](docs/IMPLEMENTATION.md).
 
 Referensi desain: [Pillars](https://thepillarsapp.com/). UI dibuat sendiri dengan hijau #174E42 dan krem #F7F5EE; tanpa aset merek Pillars.
