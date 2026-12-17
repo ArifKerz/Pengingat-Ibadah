@@ -1,0 +1,2842 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "timings": {
+        "Fajr": "04:38 (WITA)",
+        "Sunrise": "06:02 (WITA)",
+        "Dhuhr": "12:11 (WITA)",
+        "Asr": "15:36 (WITA)",
+        "Sunset": "18:20 (WITA)",
+        "Maghrib": "18:20 (WITA)",
+        "Isha": "19:34 (WITA)",
+        "Imsak": "04:28 (WITA)",
+        "Midnight": "00:11 (WITA)",
+        "Firstthird": "22:14 (WITA)",
+        "Lastthird": "02:08 (WITA)"
+      },
+      "date": {
+        "readable": "01 Dec 2026",
+        "timestamp": "1796086861",
+        "gregorian": {
+          "date": "01-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "01",
+          "weekday": {
+            "en": "Tuesday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "21-06-1448",
+          "format": "DD-MM-YYYY",
+          "day": "21",
+          "weekday": {
+            "en": "Al Thalaata",
+            "ar": "الثلاثاء"
+          },
+          "month": {
+            "number": 6,
+            "en": "Jumādá al-ākhirah",
+            "ar": "جُمادى الآخرة",
+            "days": 29
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:38 (WITA)",
+        "Sunrise": "06:02 (WITA)",
+        "Dhuhr": "12:11 (WITA)",
+        "Asr": "15:37 (WITA)",
+        "Sunset": "18:20 (WITA)",
+        "Maghrib": "18:20 (WITA)",
+        "Isha": "19:35 (WITA)",
+        "Imsak": "04:28 (WITA)",
+        "Midnight": "00:11 (WITA)",
+        "Firstthird": "22:14 (WITA)",
+        "Lastthird": "02:08 (WITA)"
+      },
+      "date": {
+        "readable": "02 Dec 2026",
+        "timestamp": "1796173261",
+        "gregorian": {
+          "date": "02-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "02",
+          "weekday": {
+            "en": "Wednesday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "22-06-1448",
+          "format": "DD-MM-YYYY",
+          "day": "22",
+          "weekday": {
+            "en": "Al Arba'a",
+            "ar": "الاربعاء"
+          },
+          "month": {
+            "number": 6,
+            "en": "Jumādá al-ākhirah",
+            "ar": "جُمادى الآخرة",
+            "days": 29
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [
+            "Urs of Sayyidina Abu Bakr as-Siddiq ر"
+          ],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:39 (WITA)",
+        "Sunrise": "06:02 (WITA)",
+        "Dhuhr": "12:11 (WITA)",
+        "Asr": "15:37 (WITA)",
+        "Sunset": "18:20 (WITA)",
+        "Maghrib": "18:20 (WITA)",
+        "Isha": "19:35 (WITA)",
+        "Imsak": "04:29 (WITA)",
+        "Midnight": "00:11 (WITA)",
+        "Firstthird": "22:14 (WITA)",
+        "Lastthird": "02:08 (WITA)"
+      },
+      "date": {
+        "readable": "03 Dec 2026",
+        "timestamp": "1796259661",
+        "gregorian": {
+          "date": "03-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "03",
+          "weekday": {
+            "en": "Thursday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "23-06-1448",
+          "format": "DD-MM-YYYY",
+          "day": "23",
+          "weekday": {
+            "en": "Al Khamees",
+            "ar": "الخميس"
+          },
+          "month": {
+            "number": 6,
+            "en": "Jumādá al-ākhirah",
+            "ar": "جُمادى الآخرة",
+            "days": 29
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:39 (WITA)",
+        "Sunrise": "06:03 (WITA)",
+        "Dhuhr": "12:12 (WITA)",
+        "Asr": "15:38 (WITA)",
+        "Sunset": "18:21 (WITA)",
+        "Maghrib": "18:21 (WITA)",
+        "Isha": "19:36 (WITA)",
+        "Imsak": "04:29 (WITA)",
+        "Midnight": "00:12 (WITA)",
+        "Firstthird": "22:15 (WITA)",
+        "Lastthird": "02:09 (WITA)"
+      },
+      "date": {
+        "readable": "04 Dec 2026",
+        "timestamp": "1796346061",
+        "gregorian": {
+          "date": "04-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "04",
+          "weekday": {
+            "en": "Friday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "24-06-1448",
+          "format": "DD-MM-YYYY",
+          "day": "24",
+          "weekday": {
+            "en": "Al Juma'a",
+            "ar": "الجمعة"
+          },
+          "month": {
+            "number": 6,
+            "en": "Jumādá al-ākhirah",
+            "ar": "جُمادى الآخرة",
+            "days": 29
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:39 (WITA)",
+        "Sunrise": "06:03 (WITA)",
+        "Dhuhr": "12:12 (WITA)",
+        "Asr": "15:38 (WITA)",
+        "Sunset": "18:21 (WITA)",
+        "Maghrib": "18:21 (WITA)",
+        "Isha": "19:36 (WITA)",
+        "Imsak": "04:29 (WITA)",
+        "Midnight": "00:12 (WITA)",
+        "Firstthird": "22:15 (WITA)",
+        "Lastthird": "02:09 (WITA)"
+      },
+      "date": {
+        "readable": "05 Dec 2026",
+        "timestamp": "1796432461",
+        "gregorian": {
+          "date": "05-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "05",
+          "weekday": {
+            "en": "Saturday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "25-06-1448",
+          "format": "DD-MM-YYYY",
+          "day": "25",
+          "weekday": {
+            "en": "Al Sabt",
+            "ar": "السبت"
+          },
+          "month": {
+            "number": 6,
+            "en": "Jumādá al-ākhirah",
+            "ar": "جُمادى الآخرة",
+            "days": 29
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:39 (WITA)",
+        "Sunrise": "06:03 (WITA)",
+        "Dhuhr": "12:13 (WITA)",
+        "Asr": "15:39 (WITA)",
+        "Sunset": "18:22 (WITA)",
+        "Maghrib": "18:22 (WITA)",
+        "Isha": "19:37 (WITA)",
+        "Imsak": "04:29 (WITA)",
+        "Midnight": "00:13 (WITA)",
+        "Firstthird": "22:16 (WITA)",
+        "Lastthird": "02:09 (WITA)"
+      },
+      "date": {
+        "readable": "06 Dec 2026",
+        "timestamp": "1796518861",
+        "gregorian": {
+          "date": "06-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "06",
+          "weekday": {
+            "en": "Sunday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "26-06-1448",
+          "format": "DD-MM-YYYY",
+          "day": "26",
+          "weekday": {
+            "en": "Al Ahad",
+            "ar": "الاحد"
+          },
+          "month": {
+            "number": 6,
+            "en": "Jumādá al-ākhirah",
+            "ar": "جُمادى الآخرة",
+            "days": 29
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:40 (WITA)",
+        "Sunrise": "06:04 (WITA)",
+        "Dhuhr": "12:13 (WITA)",
+        "Asr": "15:39 (WITA)",
+        "Sunset": "18:22 (WITA)",
+        "Maghrib": "18:22 (WITA)",
+        "Isha": "19:37 (WITA)",
+        "Imsak": "04:30 (WITA)",
+        "Midnight": "00:13 (WITA)",
+        "Firstthird": "22:16 (WITA)",
+        "Lastthird": "02:10 (WITA)"
+      },
+      "date": {
+        "readable": "07 Dec 2026",
+        "timestamp": "1796605261",
+        "gregorian": {
+          "date": "07-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "07",
+          "weekday": {
+            "en": "Monday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "27-06-1448",
+          "format": "DD-MM-YYYY",
+          "day": "27",
+          "weekday": {
+            "en": "Al Athnayn",
+            "ar": "الاثنين"
+          },
+          "month": {
+            "number": 6,
+            "en": "Jumādá al-ākhirah",
+            "ar": "جُمادى الآخرة",
+            "days": 29
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:40 (WITA)",
+        "Sunrise": "06:04 (WITA)",
+        "Dhuhr": "12:13 (WITA)",
+        "Asr": "15:40 (WITA)",
+        "Sunset": "18:23 (WITA)",
+        "Maghrib": "18:23 (WITA)",
+        "Isha": "19:38 (WITA)",
+        "Imsak": "04:30 (WITA)",
+        "Midnight": "00:13 (WITA)",
+        "Firstthird": "22:16 (WITA)",
+        "Lastthird": "02:10 (WITA)"
+      },
+      "date": {
+        "readable": "08 Dec 2026",
+        "timestamp": "1796691661",
+        "gregorian": {
+          "date": "08-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "08",
+          "weekday": {
+            "en": "Tuesday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "28-06-1448",
+          "format": "DD-MM-YYYY",
+          "day": "28",
+          "weekday": {
+            "en": "Al Thalaata",
+            "ar": "الثلاثاء"
+          },
+          "month": {
+            "number": 6,
+            "en": "Jumādá al-ākhirah",
+            "ar": "جُمادى الآخرة",
+            "days": 29
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:40 (WITA)",
+        "Sunrise": "06:04 (WITA)",
+        "Dhuhr": "12:14 (WITA)",
+        "Asr": "15:40 (WITA)",
+        "Sunset": "18:23 (WITA)",
+        "Maghrib": "18:23 (WITA)",
+        "Isha": "19:38 (WITA)",
+        "Imsak": "04:30 (WITA)",
+        "Midnight": "00:14 (WITA)",
+        "Firstthird": "22:17 (WITA)",
+        "Lastthird": "02:11 (WITA)"
+      },
+      "date": {
+        "readable": "09 Dec 2026",
+        "timestamp": "1796778061",
+        "gregorian": {
+          "date": "09-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "09",
+          "weekday": {
+            "en": "Wednesday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "29-06-1448",
+          "format": "DD-MM-YYYY",
+          "day": "29",
+          "weekday": {
+            "en": "Al Arba'a",
+            "ar": "الاربعاء"
+          },
+          "month": {
+            "number": 6,
+            "en": "Jumādá al-ākhirah",
+            "ar": "جُمادى الآخرة",
+            "days": 29
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:41 (WITA)",
+        "Sunrise": "06:05 (WITA)",
+        "Dhuhr": "12:14 (WITA)",
+        "Asr": "15:41 (WITA)",
+        "Sunset": "18:24 (WITA)",
+        "Maghrib": "18:24 (WITA)",
+        "Isha": "19:39 (WITA)",
+        "Imsak": "04:31 (WITA)",
+        "Midnight": "00:14 (WITA)",
+        "Firstthird": "22:17 (WITA)",
+        "Lastthird": "02:11 (WITA)"
+      },
+      "date": {
+        "readable": "10 Dec 2026",
+        "timestamp": "1796864461",
+        "gregorian": {
+          "date": "10-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "10",
+          "weekday": {
+            "en": "Thursday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "01-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "1",
+          "weekday": {
+            "en": "Al Khamees",
+            "ar": "الخميس"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [
+            "Beginning of the holy months"
+          ],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:41 (WITA)",
+        "Sunrise": "06:05 (WITA)",
+        "Dhuhr": "12:15 (WITA)",
+        "Asr": "15:41 (WITA)",
+        "Sunset": "18:24 (WITA)",
+        "Maghrib": "18:24 (WITA)",
+        "Isha": "19:39 (WITA)",
+        "Imsak": "04:31 (WITA)",
+        "Midnight": "00:15 (WITA)",
+        "Firstthird": "22:18 (WITA)",
+        "Lastthird": "02:12 (WITA)"
+      },
+      "date": {
+        "readable": "11 Dec 2026",
+        "timestamp": "1796950861",
+        "gregorian": {
+          "date": "11-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "11",
+          "weekday": {
+            "en": "Friday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "02-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "2",
+          "weekday": {
+            "en": "Al Juma'a",
+            "ar": "الجمعة"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [
+            "Lailat-ul-Ragha'ib"
+          ],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:41 (WITA)",
+        "Sunrise": "06:06 (WITA)",
+        "Dhuhr": "12:15 (WITA)",
+        "Asr": "15:42 (WITA)",
+        "Sunset": "18:25 (WITA)",
+        "Maghrib": "18:25 (WITA)",
+        "Isha": "19:40 (WITA)",
+        "Imsak": "04:31 (WITA)",
+        "Midnight": "00:15 (WITA)",
+        "Firstthird": "22:18 (WITA)",
+        "Lastthird": "02:12 (WITA)"
+      },
+      "date": {
+        "readable": "12 Dec 2026",
+        "timestamp": "1797037261",
+        "gregorian": {
+          "date": "12-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "12",
+          "weekday": {
+            "en": "Saturday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "03-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "3",
+          "weekday": {
+            "en": "Al Sabt",
+            "ar": "السبت"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:42 (WITA)",
+        "Sunrise": "06:06 (WITA)",
+        "Dhuhr": "12:16 (WITA)",
+        "Asr": "15:42 (WITA)",
+        "Sunset": "18:25 (WITA)",
+        "Maghrib": "18:25 (WITA)",
+        "Isha": "19:41 (WITA)",
+        "Imsak": "04:32 (WITA)",
+        "Midnight": "00:16 (WITA)",
+        "Firstthird": "22:19 (WITA)",
+        "Lastthird": "02:12 (WITA)"
+      },
+      "date": {
+        "readable": "13 Dec 2026",
+        "timestamp": "1797123661",
+        "gregorian": {
+          "date": "13-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "13",
+          "weekday": {
+            "en": "Sunday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "04-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "4",
+          "weekday": {
+            "en": "Al Ahad",
+            "ar": "الاحد"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:42 (WITA)",
+        "Sunrise": "06:07 (WITA)",
+        "Dhuhr": "12:16 (WITA)",
+        "Asr": "15:43 (WITA)",
+        "Sunset": "18:26 (WITA)",
+        "Maghrib": "18:26 (WITA)",
+        "Isha": "19:41 (WITA)",
+        "Imsak": "04:32 (WITA)",
+        "Midnight": "00:16 (WITA)",
+        "Firstthird": "22:19 (WITA)",
+        "Lastthird": "02:13 (WITA)"
+      },
+      "date": {
+        "readable": "14 Dec 2026",
+        "timestamp": "1797210061",
+        "gregorian": {
+          "date": "14-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "14",
+          "weekday": {
+            "en": "Monday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "05-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "5",
+          "weekday": {
+            "en": "Al Athnayn",
+            "ar": "الاثنين"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:43 (WITA)",
+        "Sunrise": "06:07 (WITA)",
+        "Dhuhr": "12:17 (WITA)",
+        "Asr": "15:43 (WITA)",
+        "Sunset": "18:26 (WITA)",
+        "Maghrib": "18:26 (WITA)",
+        "Isha": "19:42 (WITA)",
+        "Imsak": "04:33 (WITA)",
+        "Midnight": "00:17 (WITA)",
+        "Firstthird": "22:20 (WITA)",
+        "Lastthird": "02:13 (WITA)"
+      },
+      "date": {
+        "readable": "15 Dec 2026",
+        "timestamp": "1797296461",
+        "gregorian": {
+          "date": "15-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "15",
+          "weekday": {
+            "en": "Tuesday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "06-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "6",
+          "weekday": {
+            "en": "Al Thalaata",
+            "ar": "الثلاثاء"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [
+            "Urs of Hadhrat Shaykh Moīn al-Dīn Chishti (ق)"
+          ],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:43 (WITA)",
+        "Sunrise": "06:08 (WITA)",
+        "Dhuhr": "12:17 (WITA)",
+        "Asr": "15:44 (WITA)",
+        "Sunset": "18:27 (WITA)",
+        "Maghrib": "18:27 (WITA)",
+        "Isha": "19:42 (WITA)",
+        "Imsak": "04:33 (WITA)",
+        "Midnight": "00:17 (WITA)",
+        "Firstthird": "22:20 (WITA)",
+        "Lastthird": "02:14 (WITA)"
+      },
+      "date": {
+        "readable": "16 Dec 2026",
+        "timestamp": "1797382861",
+        "gregorian": {
+          "date": "16-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "16",
+          "weekday": {
+            "en": "Wednesday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "07-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "7",
+          "weekday": {
+            "en": "Al Arba'a",
+            "ar": "الاربعاء"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:44 (WITA)",
+        "Sunrise": "06:08 (WITA)",
+        "Dhuhr": "12:18 (WITA)",
+        "Asr": "15:44 (WITA)",
+        "Sunset": "18:27 (WITA)",
+        "Maghrib": "18:27 (WITA)",
+        "Isha": "19:43 (WITA)",
+        "Imsak": "04:34 (WITA)",
+        "Midnight": "00:18 (WITA)",
+        "Firstthird": "22:21 (WITA)",
+        "Lastthird": "02:14 (WITA)"
+      },
+      "date": {
+        "readable": "17 Dec 2026",
+        "timestamp": "1797469261",
+        "gregorian": {
+          "date": "17-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "17",
+          "weekday": {
+            "en": "Thursday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "08-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "8",
+          "weekday": {
+            "en": "Al Khamees",
+            "ar": "الخميس"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [
+            "Urs of Mawlāna Shaykh Nāzim al-Haqqāni (ق)"
+          ],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:44 (WITA)",
+        "Sunrise": "06:09 (WITA)",
+        "Dhuhr": "12:18 (WITA)",
+        "Asr": "15:45 (WITA)",
+        "Sunset": "18:28 (WITA)",
+        "Maghrib": "18:28 (WITA)",
+        "Isha": "19:43 (WITA)",
+        "Imsak": "04:34 (WITA)",
+        "Midnight": "00:18 (WITA)",
+        "Firstthird": "22:21 (WITA)",
+        "Lastthird": "02:15 (WITA)"
+      },
+      "date": {
+        "readable": "18 Dec 2026",
+        "timestamp": "1797555661",
+        "gregorian": {
+          "date": "18-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "18",
+          "weekday": {
+            "en": "Friday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "09-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "9",
+          "weekday": {
+            "en": "Al Juma'a",
+            "ar": "الجمعة"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:44 (WITA)",
+        "Sunrise": "06:09 (WITA)",
+        "Dhuhr": "12:19 (WITA)",
+        "Asr": "15:45 (WITA)",
+        "Sunset": "18:28 (WITA)",
+        "Maghrib": "18:28 (WITA)",
+        "Isha": "19:44 (WITA)",
+        "Imsak": "04:34 (WITA)",
+        "Midnight": "00:19 (WITA)",
+        "Firstthird": "22:22 (WITA)",
+        "Lastthird": "02:15 (WITA)"
+      },
+      "date": {
+        "readable": "19 Dec 2026",
+        "timestamp": "1797642061",
+        "gregorian": {
+          "date": "19-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "19",
+          "weekday": {
+            "en": "Saturday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "10-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "10",
+          "weekday": {
+            "en": "Al Sabt",
+            "ar": "السبت"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:45 (WITA)",
+        "Sunrise": "06:10 (WITA)",
+        "Dhuhr": "12:19 (WITA)",
+        "Asr": "15:46 (WITA)",
+        "Sunset": "18:29 (WITA)",
+        "Maghrib": "18:29 (WITA)",
+        "Isha": "19:44 (WITA)",
+        "Imsak": "04:35 (WITA)",
+        "Midnight": "00:19 (WITA)",
+        "Firstthird": "22:22 (WITA)",
+        "Lastthird": "02:16 (WITA)"
+      },
+      "date": {
+        "readable": "20 Dec 2026",
+        "timestamp": "1797728461",
+        "gregorian": {
+          "date": "20-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "20",
+          "weekday": {
+            "en": "Sunday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "11-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "11",
+          "weekday": {
+            "en": "Al Ahad",
+            "ar": "الاحد"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:45 (WITA)",
+        "Sunrise": "06:10 (WITA)",
+        "Dhuhr": "12:20 (WITA)",
+        "Asr": "15:46 (WITA)",
+        "Sunset": "18:29 (WITA)",
+        "Maghrib": "18:29 (WITA)",
+        "Isha": "19:45 (WITA)",
+        "Imsak": "04:35 (WITA)",
+        "Midnight": "00:20 (WITA)",
+        "Firstthird": "22:23 (WITA)",
+        "Lastthird": "02:16 (WITA)"
+      },
+      "date": {
+        "readable": "21 Dec 2026",
+        "timestamp": "1797814861",
+        "gregorian": {
+          "date": "21-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "21",
+          "weekday": {
+            "en": "Monday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "12-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "12",
+          "weekday": {
+            "en": "Al Athnayn",
+            "ar": "الاثنين"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:46 (WITA)",
+        "Sunrise": "06:10 (WITA)",
+        "Dhuhr": "12:20 (WITA)",
+        "Asr": "15:47 (WITA)",
+        "Sunset": "18:30 (WITA)",
+        "Maghrib": "18:30 (WITA)",
+        "Isha": "19:45 (WITA)",
+        "Imsak": "04:36 (WITA)",
+        "Midnight": "00:20 (WITA)",
+        "Firstthird": "22:23 (WITA)",
+        "Lastthird": "02:17 (WITA)"
+      },
+      "date": {
+        "readable": "22 Dec 2026",
+        "timestamp": "1797901261",
+        "gregorian": {
+          "date": "22-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "22",
+          "weekday": {
+            "en": "Tuesday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "13-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "13",
+          "weekday": {
+            "en": "Al Thalaata",
+            "ar": "الثلاثاء"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [
+            "Birth of Sayyidina `Ali ibn Abi Talib (ر)"
+          ],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:46 (WITA)",
+        "Sunrise": "06:11 (WITA)",
+        "Dhuhr": "12:21 (WITA)",
+        "Asr": "15:47 (WITA)",
+        "Sunset": "18:30 (WITA)",
+        "Maghrib": "18:30 (WITA)",
+        "Isha": "19:46 (WITA)",
+        "Imsak": "04:36 (WITA)",
+        "Midnight": "00:21 (WITA)",
+        "Firstthird": "22:24 (WITA)",
+        "Lastthird": "02:17 (WITA)"
+      },
+      "date": {
+        "readable": "23 Dec 2026",
+        "timestamp": "1797987661",
+        "gregorian": {
+          "date": "23-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "23",
+          "weekday": {
+            "en": "Wednesday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "14-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "14",
+          "weekday": {
+            "en": "Al Arba'a",
+            "ar": "الاربعاء"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:47 (WITA)",
+        "Sunrise": "06:11 (WITA)",
+        "Dhuhr": "12:21 (WITA)",
+        "Asr": "15:48 (WITA)",
+        "Sunset": "18:31 (WITA)",
+        "Maghrib": "18:31 (WITA)",
+        "Isha": "19:46 (WITA)",
+        "Imsak": "04:37 (WITA)",
+        "Midnight": "00:21 (WITA)",
+        "Firstthird": "22:24 (WITA)",
+        "Lastthird": "02:18 (WITA)"
+      },
+      "date": {
+        "readable": "24 Dec 2026",
+        "timestamp": "1798074061",
+        "gregorian": {
+          "date": "24-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "24",
+          "weekday": {
+            "en": "Thursday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "15-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "15",
+          "weekday": {
+            "en": "Al Khamees",
+            "ar": "الخميس"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [
+            "Urs of Sayyidina Jāfar as-Sādiq (ق)",
+            "Urs of Zaynab bint Ali (ر)"
+          ],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:47 (WITA)",
+        "Sunrise": "06:12 (WITA)",
+        "Dhuhr": "12:22 (WITA)",
+        "Asr": "15:48 (WITA)",
+        "Sunset": "18:31 (WITA)",
+        "Maghrib": "18:31 (WITA)",
+        "Isha": "19:47 (WITA)",
+        "Imsak": "04:37 (WITA)",
+        "Midnight": "00:22 (WITA)",
+        "Firstthird": "22:25 (WITA)",
+        "Lastthird": "02:18 (WITA)"
+      },
+      "date": {
+        "readable": "25 Dec 2026",
+        "timestamp": "1798160461",
+        "gregorian": {
+          "date": "25-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "25",
+          "weekday": {
+            "en": "Friday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "16-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "16",
+          "weekday": {
+            "en": "Al Juma'a",
+            "ar": "الجمعة"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:48 (WITA)",
+        "Sunrise": "06:13 (WITA)",
+        "Dhuhr": "12:22 (WITA)",
+        "Asr": "15:49 (WITA)",
+        "Sunset": "18:32 (WITA)",
+        "Maghrib": "18:32 (WITA)",
+        "Isha": "19:47 (WITA)",
+        "Imsak": "04:38 (WITA)",
+        "Midnight": "00:22 (WITA)",
+        "Firstthird": "22:25 (WITA)",
+        "Lastthird": "02:19 (WITA)"
+      },
+      "date": {
+        "readable": "26 Dec 2026",
+        "timestamp": "1798246861",
+        "gregorian": {
+          "date": "26-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "26",
+          "weekday": {
+            "en": "Saturday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "17-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "17",
+          "weekday": {
+            "en": "Al Sabt",
+            "ar": "السبت"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:49 (WITA)",
+        "Sunrise": "06:13 (WITA)",
+        "Dhuhr": "12:23 (WITA)",
+        "Asr": "15:49 (WITA)",
+        "Sunset": "18:32 (WITA)",
+        "Maghrib": "18:32 (WITA)",
+        "Isha": "19:48 (WITA)",
+        "Imsak": "04:39 (WITA)",
+        "Midnight": "00:23 (WITA)",
+        "Firstthird": "22:26 (WITA)",
+        "Lastthird": "02:19 (WITA)"
+      },
+      "date": {
+        "readable": "27 Dec 2026",
+        "timestamp": "1798333261",
+        "gregorian": {
+          "date": "27-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "27",
+          "weekday": {
+            "en": "Sunday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "18-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "18",
+          "weekday": {
+            "en": "Al Ahad",
+            "ar": "الاحد"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:49 (WITA)",
+        "Sunrise": "06:14 (WITA)",
+        "Dhuhr": "12:23 (WITA)",
+        "Asr": "15:50 (WITA)",
+        "Sunset": "18:32 (WITA)",
+        "Maghrib": "18:32 (WITA)",
+        "Isha": "19:48 (WITA)",
+        "Imsak": "04:39 (WITA)",
+        "Midnight": "00:23 (WITA)",
+        "Firstthird": "22:26 (WITA)",
+        "Lastthird": "02:20 (WITA)"
+      },
+      "date": {
+        "readable": "28 Dec 2026",
+        "timestamp": "1798419661",
+        "gregorian": {
+          "date": "28-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "28",
+          "weekday": {
+            "en": "Monday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "19-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "19",
+          "weekday": {
+            "en": "Al Athnayn",
+            "ar": "الاثنين"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:50 (WITA)",
+        "Sunrise": "06:14 (WITA)",
+        "Dhuhr": "12:23 (WITA)",
+        "Asr": "15:50 (WITA)",
+        "Sunset": "18:33 (WITA)",
+        "Maghrib": "18:33 (WITA)",
+        "Isha": "19:48 (WITA)",
+        "Imsak": "04:40 (WITA)",
+        "Midnight": "00:23 (WITA)",
+        "Firstthird": "22:27 (WITA)",
+        "Lastthird": "02:20 (WITA)"
+      },
+      "date": {
+        "readable": "29 Dec 2026",
+        "timestamp": "1798506061",
+        "gregorian": {
+          "date": "29-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "29",
+          "weekday": {
+            "en": "Tuesday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "20-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "20",
+          "weekday": {
+            "en": "Al Thalaata",
+            "ar": "الثلاثاء"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:50 (WITA)",
+        "Sunrise": "06:15 (WITA)",
+        "Dhuhr": "12:24 (WITA)",
+        "Asr": "15:50 (WITA)",
+        "Sunset": "18:33 (WITA)",
+        "Maghrib": "18:33 (WITA)",
+        "Isha": "19:49 (WITA)",
+        "Imsak": "04:40 (WITA)",
+        "Midnight": "00:24 (WITA)",
+        "Firstthird": "22:27 (WITA)",
+        "Lastthird": "02:21 (WITA)"
+      },
+      "date": {
+        "readable": "30 Dec 2026",
+        "timestamp": "1798592461",
+        "gregorian": {
+          "date": "30-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "30",
+          "weekday": {
+            "en": "Wednesday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "21-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "21",
+          "weekday": {
+            "en": "Al Arba'a",
+            "ar": "الاربعاء"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    },
+    {
+      "timings": {
+        "Fajr": "04:51 (WITA)",
+        "Sunrise": "06:15 (WITA)",
+        "Dhuhr": "12:24 (WITA)",
+        "Asr": "15:51 (WITA)",
+        "Sunset": "18:34 (WITA)",
+        "Maghrib": "18:34 (WITA)",
+        "Isha": "19:49 (WITA)",
+        "Imsak": "04:41 (WITA)",
+        "Midnight": "00:24 (WITA)",
+        "Firstthird": "22:28 (WITA)",
+        "Lastthird": "02:21 (WITA)"
+      },
+      "date": {
+        "readable": "31 Dec 2026",
+        "timestamp": "1798678861",
+        "gregorian": {
+          "date": "31-12-2026",
+          "format": "DD-MM-YYYY",
+          "day": "31",
+          "weekday": {
+            "en": "Thursday"
+          },
+          "month": {
+            "number": 12,
+            "en": "December"
+          },
+          "year": "2026",
+          "designation": {
+            "abbreviated": "AD",
+            "expanded": "Anno Domini"
+          },
+          "lunarSighting": false
+        },
+        "hijri": {
+          "date": "22-07-1448",
+          "format": "DD-MM-YYYY",
+          "day": "22",
+          "weekday": {
+            "en": "Al Khamees",
+            "ar": "الخميس"
+          },
+          "month": {
+            "number": 7,
+            "en": "Rajab",
+            "ar": "رَجَب",
+            "days": 30
+          },
+          "year": "1448",
+          "designation": {
+            "abbreviated": "AH",
+            "expanded": "Anno Hegirae"
+          },
+          "holidays": [],
+          "adjustedHolidays": [],
+          "method": "HJCoSA"
+        }
+      },
+      "meta": {
+        "latitude": -3.3186,
+        "longitude": 114.5944,
+        "timezone": "Asia/Makassar",
+        "method": {
+          "id": 20,
+          "name": "Kementerian Agama Republik Indonesia",
+          "params": {
+            "Fajr": 20,
+            "Isha": 18
+          },
+          "location": {
+            "latitude": -6.2087634,
+            "longitude": 106.845599
+          }
+        },
+        "latitudeAdjustmentMethod": "ANGLE_BASED",
+        "midnightMode": "STANDARD",
+        "school": "STANDARD",
+        "offset": {
+          "Imsak": 0,
+          "Fajr": 0,
+          "Sunrise": 0,
+          "Dhuhr": 0,
+          "Asr": 0,
+          "Maghrib": 0,
+          "Sunset": 0,
+          "Isha": 0,
+          "Midnight": 0
+        }
+      }
+    }
+  ]
+}

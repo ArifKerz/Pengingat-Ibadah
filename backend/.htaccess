@@ -1,0 +1,9 @@
+Options -Indexes
+RewriteEngine On
+
+<Files "config.php">
+  Require all denied
+</Files>
+
+RewriteRule ^api/activities/?$ index.php [QSA,L]
+RewriteRule ^api/activities/([1-9][0-9]*)/?$ index.php?id=$1 [QSA,L]

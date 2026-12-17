@@ -1,0 +1,138 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Architecture Decision Records | Pengingat Ibadah</title><style>
+:root{color-scheme:light;--ink:#1c3438;--muted:#526469;--accent:#176858;--line:#d9e4df}
+*{box-sizing:border-box}body{margin:0;background:#f5f7f5;color:var(--ink);font:16px/1.75 "Segoe UI",Arial,sans-serif}header{background:#103d37;color:white;padding:48px max(6vw,24px) 40px}header .kicker{letter-spacing:.14em;font-size:12px;text-transform:uppercase;color:#afd8c8}h1.title{font-size:clamp(27px,4vw,42px);line-height:1.25;max-width:1000px;margin:12px 0}header p{color:#d1e4dd;margin:10px 0}nav{display:flex;gap:14px;flex-wrap:wrap}nav a{color:#fff}main{display:grid;grid-template-columns:240px minmax(0,1fr);max-width:1480px;margin:auto;gap:38px;padding:34px}aside{font-size:13px;align-self:start;position:sticky;top:20px;max-height:92vh;overflow:auto}aside a{display:block;margin:0 0 10px;text-decoration:none;color:var(--muted);line-height:1.4}aside a:hover{color:var(--accent)}article{min-width:0;background:#fff;padding:34px 42px;border:1px solid var(--line);border-radius:12px}article h1{font-size:26px;line-height:1.4;margin:44px 0 20px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:20px}article h1:first-child{margin-top:0}h2{font-size:21px}p{margin:0 0 18px}a{color:#116a5a;text-underline-offset:3px}strong{font-weight:650}li{margin:5px 0}.table-wrap{overflow-x:auto;margin:24px 0;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.6}th,td{padding:12px 14px;vertical-align:top;text-align:left;border-bottom:1px solid var(--line);min-width:110px}th{background:#eaf2ed;color:#174c40}tr:last-child td{border-bottom:0}tr:nth-child(even) td{background:#fafcfb}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f4f2;border-radius:8px;padding:20px;font-size:13px;line-height:1.65}code{font-family:Consolas,monospace}blockquote{margin:20px 0;border-left:4px solid #176858;padding:4px 18px;background:#f0f6f2}.architecture{padding:20px;background:#f1f7f4;border-radius:10px;margin:22px 0}.flow{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px 0}.flow span{background:white;border:1px solid #9bbfb0;padding:10px 14px;border-radius:8px;text-align:center}.flow.small{font-size:12px}footer{text-align:center;font-size:13px;color:var(--muted);padding:10px 20px 32px}
+@media(max-width:850px){main{display:block;padding:18px}aside{position:static;max-height:none;margin-bottom:24px}article{padding:22px}article h1{font-size:23px}}
+@media print{body{background:white;font-size:11pt}header{background:white;color:#103d37;padding:10px 0}header p,header .kicker{color:#526469}nav,aside,footer{display:none}main{display:block;padding:0}article{border:0;padding:0}article h1{break-after:avoid}tr{break-inside:avoid}.table-wrap{overflow:visible}pre{break-inside:avoid}}
+</style></head><body><header><div class="kicker">Rancangan Flutter · 15 Desember 2026 · Usulan</div><h1 class="title">Architecture Decision Records</h1><p>Aplikasi Pengingat Jadwal Ibadah dan Kegiatan Masjid</p><nav><a href="workflow-aplikasi.html">Workflow</a><a href="adr-arsitektur.html">ADR</a></nav></header><main><aside aria-label="Daftar isi"><a href="#bagian-1">ADR 001 Platform awal Android dengan Flutter</a><a href="#bagian-2">ADR 002 SQLite untuk agenda dan cache lokal</a><a href="#bagian-3">ADR 003 Memisahkan kebutuhan lokal dari CRUD REST</a><a href="#bagian-4">ADR 004 API salat dibungkus adapter dan hasilnya di-cache</a><a href="#bagian-5">ADR 005 Dio dan penanganan kegagalan terpusat</a><a href="#bagian-6">ADR 006 FutureBuilder dan state bersama memiliki peran berbeda</a><a href="#bagian-7">ADR 007 Notifikasi lokal per kejadian untuk pengingat waktu</a><a href="#bagian-8">ADR 008 WorkManager untuk pembaruan yang boleh tertunda</a><a href="#bagian-9">ADR 009 Menyimpan niat penjadwalan agar dapat dipulihkan</a><a href="#bagian-10">ADR 010 OCR poster sebagai fitur ML Kit</a><a href="#bagian-11">ADR 011 Waktu berbasis zona lokasi kegiatan</a><a href="#bagian-12">ADR 012 Autentikasi dan keamanan sesuai lingkup</a><a href="#bagian-13">ADR 013 Sinkronisasi sederhana untuk versi bersama</a><a href="#bagian-14">Daftar pemeriksaan sebelum ADR diterima</a></aside><article><p><strong>ADR</strong> berarti Architecture Decision Record: catatan mengenai keputusan arsitektur, konteksnya, alternatif yang dipertimbangkan, alasan memilihnya, dan konsekuensinya.</p>
+<p>Untuk <strong>Aplikasi Pengingat Jadwal Ibadah dan Kegiatan Masjid</strong>, seluruh keputusan berikut berstatus <strong>Diusulkan</strong>, tanggal <strong>15 Desember 2026</strong>. Status ini membedakan rancangan dari keputusan yang sudah disetujui dan diuji. Setelah lingkup tugas dipastikan, ubah keputusan terkait menjadi Diterima. Jika suatu pilihan diganti, buat ADR pengganti dan tautkan keputusan lama.</p>
+<p>Ringkasan: mulai dari Flutter Android, SQLite, Dio, cache jadwal salat, dan notifikasi lokal. OCR poster adalah pilihan ML Kit yang sesuai. Backend CI4 ditambahkan jika perlu CRUD REST atau distribusi kegiatan ke banyak perangkat.</p>
+<h1 id="bagian-1">ADR 001 Platform awal Android dengan Flutter</h1>
+<p><strong>Status:</strong> Diusulkan.</p>
+<p><strong>Konteks:</strong> Materi menggunakan Flutter. Fitur utama bergantung pada integrasi perangkat: database lokal, penjadwalan Android, serta OCR kamera/galeri.</p>
+<p><strong>Keputusan:</strong> Mengembangkan MVP Flutter untuk Android dan memvalidasi fungsi inti di HP fisik. Dukungan iOS atau web menjadi pekerjaan berikutnya.</p>
+<p><strong>Alternatif:</strong> Langsung mendukung Android, iOS, web, dan desktop; atau membuat aplikasi Android native.</p>
+<p><strong>Alasan:</strong> Satu platform mengurangi variasi izin dan mekanisme background selama pengerjaan kuliah. Flutter sesuai tujuan pembelajaran.</p>
+<p><strong>Konsekuensi:</strong> UI Flutter dapat digunakan kembali, tetapi konfigurasi plugin dan aturan background harus ditinjau ulang untuk setiap platform. Keberhasilan demo di browser tidak membuktikan notifikasi Android bekerja.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Jika perangkat penilaian atau kebutuhan pengguna menetapkan platform lain.</p>
+<h1 id="bagian-2">ADR 002 SQLite untuk agenda dan cache lokal</h1>
+<p><strong>Status:</strong> Diusulkan.</p>
+<p><strong>Konteks:</strong> Agenda, jadwal salat, dan pengingat saling berhubungan serta harus tetap dapat dibaca setelah aplikasi ditutup.</p>
+<p><strong>Keputusan:</strong> Memakai SQLite melalui sqflite. Agenda pribadi dan preferensi pengingat berada di perangkat. Jadwal salat dari API disimpan sebagai cache. Gunakan transaksi, index, foreign key, dan migrasi skema.</p>
+<p><strong>Alternatif:</strong> SharedPreferences untuk seluruh data; file JSON; database NoSQL lokal; database cloud sejak awal.</p>
+<p><strong>Alasan:</strong> SQL cocok untuk filter tanggal, hubungan masjid dengan kegiatan, dan catatan job notifikasi. Pilihan ini sejalan dengan praktikum persistence. <a href="https://docs.flutter.dev/cookbook/persistence/sqlite">Panduan Flutter SQLite</a>.</p>
+<p><strong>Konsekuensi positif:</strong> CRUD lokal dapat berjalan tanpa server kegiatan. Data mudah difilter berdasarkan tanggal dan kategori.</p>
+<p><strong>Biaya dan batasan:</strong> Perlu menulis migrasi dan menangani perubahan skema. Data tidak otomatis tersinkron ke HP lain dan dapat hilang saat data aplikasi dihapus atau aplikasi di-uninstall.</p>
+<p><strong>Aturan implementasi:</strong> Simpan waktu sebagai UTC dengan unit konsisten dan sertakan zona IANA. Jangan menyimpan daftar kegiatan sebagai satu string JSON dalam SharedPreferences.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Jika perlu berbagi data antarperangkat atau kerumitan SQL mulai menuntut generator query seperti Drift. Pergantian library tetap memerlukan rencana migrasi.</p>
+<h1 id="bagian-3">ADR 003 Memisahkan kebutuhan lokal dari CRUD REST</h1>
+<p><strong>Status:</strong> Diusulkan, bergantung pada rubrik tugas.</p>
+<p><strong>Konteks:</strong> Contoh tugas pengguna menggabungkan ML Kit dengan CRUD melalui REST API. Mengambil jadwal salat hanya mencakup operasi GET, sedangkan CRUD SQLite bukan CRUD REST.</p>
+<p><strong>Keputusan:</strong> Versi pribadi boleh menggunakan SQLite dan API salat saja. Jika CRUD REST wajib atau pengurus harus membagikan kegiatan, gunakan CI4 dengan database server untuk CRUD kegiatan masjid. SQLite HP menjadi cache kegiatan bersama dan sumber data pengingat pribadi.</p>
+<p><strong>Alternatif:</strong> Mengklaim CRUD SQLite sebagai CRUD REST; memakai layanan API contoh yang tidak menyimpan data secara persisten; langsung menggunakan layanan cloud tanpa kontrak REST yang sesuai tugas.</p>
+<p><strong>Alasan:</strong> Backend diperlukan untuk data bersama dan otorisasi pengurus. CI4 sesuai pengenalan server dalam materi, tetapi bukan satu-satunya framework yang mungkin dipakai.</p>
+<p><strong>Konsekuensi:</strong> Versi bersama memerlukan deployment, pengelolaan akun, koneksi internet untuk perubahan pengurus, serta pengujian akses. Database server boleh MySQL/MariaDB; SQLite server dapat dipakai untuk demo kecil dengan pertimbangan operasional tersendiri.</p>
+<p><strong>Aturan implementasi:</strong> Server menjadi sumber kebenaran kegiatan bersama. Jamaah menyimpan pilihan pengingat di HP. Pengguna umum tidak boleh mengubah kegiatan pengurus hanya dengan mengganti ID request.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Setelah dosen memastikan apakah CRUD REST wajib. Jika wajib, backend masuk cakupan rilis pertama.</p>
+<h1 id="bagian-4">ADR 004 API salat dibungkus adapter dan hasilnya di-cache</h1>
+<p><strong>Status:</strong> Diusulkan.</p>
+<p><strong>Konteks:</strong> Jadwal dipengaruhi tanggal, koordinat, metode, dan zona waktu. API bisa gagal atau berubah.</p>
+<p><strong>Keputusan:</strong> Gunakan interface PrayerScheduleRepository dengan adapter penyedia. Kandidat awal AlAdhan untuk mengambil kalender bulanan; simpan data valid di SQLite dengan identitas wilayah, tanggal, penyedia, metode, dan waktu fetch.</p>
+<p><strong>Alternatif:</strong> Request setiap kali widget dibangun; hanya mengambil satu hari tanpa cache; menghitung sendiri jadwal secara astronomis; memakai penyedia lain.</p>
+<p><strong>Alasan:</strong> Cache mengurangi ketergantungan pada jaringan. Adapter memisahkan format JSON penyedia dari model yang dipakai UI.</p>
+<p><strong>Konsekuensi:</strong> Perlu validasi hasil dan pembaruan lintas bulan. Cache bukan jaminan offline selamanya. Jadwal yang belum tersedia tidak boleh diisi dengan jadwal hari sebelumnya.</p>
+<p><strong>Validasi sumber:</strong> AlAdhan mencantumkan metode KEMENAG dengan ID 20, tetapi layanan itu bukan otomatis API resmi Kemenag. Bandingkan hasil pada tanggal yang sama dengan acuan masjid, termasuk waktu, metode, dan zona. <a href="https://aladhan.com/prayer-times-api">Dokumentasi penyedia</a>.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Jika acuan lokal berbeda secara material, penyedia tidak stabil, atau ada ketentuan kampus mengenai sumber jadwal.</p>
+<p><strong>Catatan:</strong> URL kandidat didokumentasikan untuk implementasi; belum ada uji kontrak endpoint langsung atau hasil perbandingan jadwal dalam pekerjaan ini.</p>
+<h1 id="bagian-5">ADR 005 Dio dan penanganan kegagalan terpusat</h1>
+<p><strong>Status:</strong> Diusulkan.</p>
+<p><strong>Konteks:</strong> Materi FutureBuilder menggunakan Dio dan membedakan timeout, kesalahan koneksi, HTTP, serta format data.</p>
+<p><strong>Keputusan:</strong> Memakai Dio pada service API; ubah exception teknis menjadi kegagalan aplikasi dengan pesan yang sesuai. Model Dart memvalidasi JSON sebelum data ditulis ke database.</p>
+<p><strong>Alternatif:</strong> Package http dengan pemetaan manual; request langsung dari widget; meneruskan exception mentah ke UI.</p>
+<p><strong>Alasan:</strong> Konsisten dengan materi dan mengurangi duplikasi konfigurasi timeout serta pemetaan error.</p>
+<p><strong>Konsekuensi:</strong> Ada dependency tambahan dan adapter exception yang perlu disesuaikan dengan versi Dio terpasang. Jangan menyalin enum versi materi tanpa memastikan ketersediaannya.</p>
+<p><strong>Aturan implementasi:</strong> Timeout awal 10 detik connect dan 15 detik receive dapat digunakan sebagai parameter uji lalu disesuaikan. Catat log hanya seperlunya dan samarkan token. Retry GET dibatasi; POST tidak otomatis diulang tanpa strategi idempotensi. Kesalahan sertifikat tidak diatasi dengan menonaktifkan validasi TLS.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Bila dependency menjadi tidak sesuai SDK atau kebutuhan jaringan lebih sederhana.</p>
+<h1 id="bagian-6">ADR 006 FutureBuilder dan state bersama memiliki peran berbeda</h1>
+<p><strong>Status:</strong> Diusulkan.</p>
+<p><strong>Konteks:</strong> Jadwal salat memiliki satu operasi pemuatan, sementara agenda dan pengaturan dipakai beberapa halaman.</p>
+<p><strong>Keputusan:</strong> Gunakan FutureBuilder untuk hasil pemuatan jadwal dan GetX secara terbatas untuk navigasi serta state agenda/pengaturan. Repository tetap bebas dari ketergantungan widget dan navigasi.</p>
+<p><strong>Alternatif:</strong> Seluruh state menggunakan setState; seluruh state menggunakan GetX; memakai Provider/Riverpod dari awal.</p>
+<p><strong>Alasan:</strong> Materi FutureBuilder tetap terlihat penerapannya, sementara perubahan agenda antarhalaman dapat dibagikan tanpa mengulang SQL di widget.</p>
+<p><strong>Konsekuensi:</strong> Perlu aturan kepemilikan state. Jangan menyimpan dua versi daftar jadwal atau dua loading flag untuk operasi yang sama.</p>
+<p><strong>Aturan implementasi:</strong> Buat Future pada initState atau saat aksi refresh/ganti wilayah. Tangani waiting, error, kosong, dan data. Countdown menggunakan Timer yang dihentikan saat dispose dan dihitung ulang dari waktu target saat resume. <a href="https://docs.flutter.dev/cookbook/networking/fetch-data">Panduan Flutter</a>.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Jika aturan kuliah mewajibkan satu state manager tertentu atau state lintas fitur menjadi lebih kompleks.</p>
+<h1 id="bagian-7">ADR 007 Notifikasi lokal per kejadian untuk pengingat waktu</h1>
+<p><strong>Status:</strong> Diusulkan.</p>
+<p><strong>Konteks:</strong> Pengingat harus bisa dipicu ketika UI tidak aktif, sedangkan jam salat berubah setiap tanggal.</p>
+<p><strong>Keputusan:</strong> Memakai flutter_local_notifications dengan zonedSchedule. Buat jadwal satu kali untuk setiap tanggal dan salat/kegiatan; gunakan timezone. Mulai dengan jendela 7 hari, ditambah secara berkala.</p>
+<p><strong>Alternatif:</strong> Timer.periodic sepanjang hari; pengulangan jam yang sama setiap hari; WorkManager sebagai alarm; push server sebagai satu-satunya pengingat.</p>
+<p><strong>Alasan:</strong> Sistem operasi menyimpan jadwal notifikasi; Timer pada proses Dart tidak memberi perilaku tersebut. <a href="https://pub.dev/packages/flutter_local_notifications">Dokumentasi plugin</a>.</p>
+<p><strong>Konsekuensi:</strong> Perlu izin, konfigurasi receiver/channel, pemulihan reboot, serta pengujian perangkat. Jadwal yang diterima sistem belum membuktikan notifikasi sudah ditampilkan.</p>
+<p><strong>Aturan implementasi:</strong> Exact alarm dipakai bila diizinkan. Bila izin ditolak, gunakan jalur inexact yang dinyatakan kepada pengguna. Jangan menjanjikan ketepatan yang sama. Uji salat setelah tengah malam, offset yang melewati hari, serta jadwal yang sudah lewat.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Jika kebutuhan berubah menjadi alarm yang menjalankan aksi lain atau audio panjang. Fitur tersebut memerlukan penilaian integrasi Android tersendiri.</p>
+<h1 id="bagian-8">ADR 008 WorkManager untuk pembaruan yang boleh tertunda</h1>
+<p><strong>Status:</strong> Diusulkan.</p>
+<p><strong>Konteks:</strong> Data perlu diperbarui saat UI tidak aktif, tetapi Android mengendalikan kapan pekerjaan background bisa berjalan.</p>
+<p><strong>Keputusan:</strong> Memakai satu periodic task unik, dengan interval awal 12 jam dan syarat jaringan, untuk memperbarui cache serta melakukan rekonsiliasi setelah data baru tersedia. Muat ulang juga ketika aplikasi dibuka.</p>
+<p><strong>Alternatif:</strong> Polling setiap detik; periodic task per kegiatan; foreground service terus-menerus; hanya mengandalkan pembukaan aplikasi.</p>
+<p><strong>Alasan:</strong> Pembaruan data boleh terlambat, berbeda dengan pemicu pengingat. Android menetapkan batas minimum 15 menit pada pekerjaan periodik dan pelaksanaan dapat tertunda. <a href="https://developer.android.com/reference/androidx/work/PeriodicWorkRequest">Android PeriodicWorkRequest</a>.</p>
+<p><strong>Konsekuensi:</strong> Tidak boleh bergantung pada task ini untuk berbunyi tepat waktu atau pasti memperpanjang jendela setiap 12 jam. Jika OS terus menundanya, jendela notifikasi dapat habis.</p>
+<p><strong>Aturan implementasi:</strong> Callback top-level dengan konfigurasi release sesuai plugin. Inisialisasi resource background yang diperlukan, tangani kegagalan, dan hindari pendaftaran task berulang dengan nama berbeda. Pembaruan UI dan background perlu koordinasi ketika mengubah database/job yang sama.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Jika skala sinkronisasi meningkat atau server perlu mengirim pemberitahuan perubahan yang cepat.</p>
+<h1 id="bagian-9">ADR 009 Menyimpan niat penjadwalan agar dapat dipulihkan</h1>
+<p><strong>Status:</strong> Diusulkan.</p>
+<p><strong>Konteks:</strong> Transaksi SQLite tidak dapat sekaligus mengesahkan pendaftaran alarm ke Android. Aplikasi bisa berhenti di tengah operasi.</p>
+<p><strong>Keputusan:</strong> Simpan notification_jobs yang memuat logical_key, ID integer stabil, waktu pemicu, status yang diinginkan, status yang sudah diterapkan, dan error terakhir. Service rekonsiliasi menyamakan niat database dengan pending notification OS.</p>
+<p><strong>Alternatif:</strong> Memanggil schedule sekali setelah insert tanpa catatan; membatalkan seluruh notifikasi dan membuat ulang semuanya pada setiap perubahan.</p>
+<p><strong>Alasan:</strong> Job yang belum selesai dapat dicoba kembali, dan notifikasi lama dapat dilacak ketika kegiatan diedit atau dihapus.</p>
+<p><strong>Konsekuensi:</strong> Menambah tabel dan logika pemulihan. Status job tidak boleh ditafsirkan sebagai bukti penyampaian atau pembacaan notifikasi.</p>
+<p><strong>Aturan implementasi:</strong> logical_key unik; ID dipersistenkan dan tidak berasal dari hashCode sementara. Pembatalan menyimpan ID sampai selesai. Rekonsiliasi harus idempoten dan diserialkan antara foreground/background. Uji simulasi proses berhenti setelah penyimpanan data tetapi sebelum schedule.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Jika arsitektur notifikasi berubah atau tersedia mekanisme transaksi yang berbeda.</p>
+<h1 id="bagian-10">ADR 010 OCR poster sebagai fitur ML Kit</h1>
+<p><strong>Status:</strong> Diusulkan; masuk fitur wajib bila ML Kit diwajibkan dalam tugas.</p>
+<p><strong>Konteks:</strong> Contoh tugas memasangkan aplikasi dengan fitur ML Kit. Poster kajian dan kegiatan merupakan masukan yang relevan bagi domain ini.</p>
+<p><strong>Keputusan:</strong> Gunakan Text Recognition untuk mengekstrak teks poster dari kamera/galeri. Hasil diarahkan ke form konfirmasi sebelum disimpan menjadi kegiatan.</p>
+<p><strong>Alternatif:</strong> Barcode Scanning untuk QR detail kegiatan; Face Detection untuk absensi; fitur ML yang tidak berhubungan dengan agenda.</p>
+<p><strong>Alasan:</strong> OCR membantu pemasukan data tanpa mengubah tujuan aplikasi menjadi sistem absensi. QR dapat menjadi fitur lanjutan bila ada penerbit kode dan format payload yang jelas.</p>
+<p><strong>Konsekuensi:</strong> Poster buram, susunan dekoratif, serta tanggal tanpa tahun bisa menghasilkan data salah atau tidak lengkap. ML Kit membaca teks; logika penafsiran tanggal/jam dibuat terpisah. Fokus demo pada huruf Latin. <a href="https://developers.google.com/ml-kit/vision/text-recognition/v2">Dokumentasi ML Kit</a>.</p>
+<p><strong>Aturan implementasi:</strong> Tampilkan hasil dan field yang belum lengkap; minta koreksi sebelum simpan. Tidak menjanjikan pengenalan teks Arab. Pengolahan menggunakan SDK pada perangkat; gambar tidak dikirim ke backend secara default. Jika model perlu diunduh pada konfigurasi yang dipilih, jelaskan kebutuhan koneksi pertama dan uji keadaan model belum tersedia.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Jika rubrik menetapkan jenis ML Kit tertentu atau pengguna lebih banyak menerima QR daripada poster.</p>
+<h1 id="bagian-11">ADR 011 Waktu berbasis zona lokasi kegiatan</h1>
+<p><strong>Status:</strong> Diusulkan.</p>
+<p><strong>Konteks:</strong> Masjid bisa berada di zona yang berbeda dari perangkat. String jam tanpa tanggal/zona rentan menghasilkan pengingat salah.</p>
+<p><strong>Keputusan:</strong> Simpan waktu kejadian sebagai UTC, zona IANA asal, dan tanggal lokal untuk pengelompokan jadwal salat. Zona kegiatan mengikuti tempat kegiatan; tampilan menuliskan zona bila berpotensi membingungkan.</p>
+<p><strong>Alternatif:</strong> Menggunakan zona perangkat untuk semua data; hard-code Asia/Jakarta; menyimpan hanya string HH:mm.</p>
+<p><strong>Alasan:</strong> Konversi menjadi eksplisit dan perubahan zona perangkat tidak menggeser waktu kejadian masjid.</p>
+<p><strong>Konsekuensi:</strong> Semua input manual, data API, dan tampilan harus melewati fungsi konversi yang konsisten. Kegiatan berulang masa depan memerlukan aturan jam lokal dan zona asal, bukan hanya menambah durasi UTC secara membabi buta.</p>
+<p><strong>Aturan implementasi:</strong> Untuk contoh Banjarmasin gunakan Asia/Makassar. Ketika kota berubah, ganti kumpulan jadwal salat dan batalkan job wilayah lama. Jangan mengubah kegiatan masjid lain secara otomatis. Uji perpindahan WIB/WITA/WIT dan batas tanggal.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Ketika fitur pengingat ibadah yang mengikuti lokasi pengguna ditambahkan; definisikan kebijakan pindah lokasi secara eksplisit.</p>
+<h1 id="bagian-12">ADR 012 Autentikasi dan keamanan sesuai lingkup</h1>
+<p><strong>Status:</strong> Diusulkan.</p>
+<p><strong>Konteks:</strong> Versi pribadi tidak memerlukan akun. Versi bersama memerlukan pembatasan siapa yang dapat mengubah kegiatan masjid.</p>
+<p><strong>Keputusan:</strong> Tanpa login pada versi pribadi. Versi bersama menggunakan autentikasi server dan pemeriksaan peran pengurus per masjid; token disimpan menggunakan penyimpanan aman platform. SharedPreferences hanya untuk preferensi yang tidak sensitif.</p>
+<p><strong>Alternatif:</strong> Login admin yang kredensialnya ditulis di APK; boolean isLoggedIn sebagai satu-satunya bukti akses; menaruh password/token di preferences.</p>
+<p><strong>Alasan:</strong> Contoh login pada materi adalah demonstrasi persistensi status, bukan model otorisasi server.</p>
+<p><strong>Konsekuensi:</strong> Versi bersama membutuhkan penanganan sesi kedaluwarsa, logout, 401/403, dan pengujian akses berdasarkan masjid.</p>
+<p><strong>Aturan implementasi:</strong> Gunakan HTTPS. Secret yang benar-benar harus dirahasiakan disimpan di server; --dart-define dan file .env tidak membuat secret aman dari pembacaan APK. API publik tanpa secret tidak perlu diberi proxy hanya demi meniru contoh News App. SQL menggunakan parameter binding; hasil OCR diperlakukan sebagai input yang perlu divalidasi.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Jika ditambahkan data sensitif, pembayaran, atau pembagian peran yang lebih luas.</p>
+<h1 id="bagian-13">ADR 013 Sinkronisasi sederhana untuk versi bersama</h1>
+<p><strong>Status:</strong> Diusulkan, hanya berlaku jika backend dipakai.</p>
+<p><strong>Konteks:</strong> Kegiatan dapat diubah pengurus ketika perangkat jamaah sedang offline. Penghapusan harus membatalkan pengingat setelah perangkat mengetahui perubahan.</p>
+<p><strong>Keputusan:</strong> Pengurus menulis saat online; jamaah membaca cache dan memperbarui melalui GET. Respons server menjadi acuan data bersama. Gunakan version/updated_at untuk mendeteksi konflik edit. Pengingat pribadi selalu dimiliki perangkat.</p>
+<p><strong>Alternatif:</strong> Sinkronisasi dua arah dengan antrean perubahan offline sejak MVP; last-write-wins tanpa deteksi konflik; push sebagai sumber data tunggal.</p>
+<p><strong>Alasan:</strong> Menghindari kompleksitas penyatuan perubahan sebelum alur inti stabil.</p>
+<p><strong>Konsekuensi:</strong> Perubahan kegiatan tidak langsung diketahui perangkat offline. UI menampilkan waktu sinkronisasi terakhir. Pengingat lama dapat tetap aktif sampai pembaruan diterima.</p>
+<p><strong>Aturan implementasi:</strong> Sinkronisasi snapshot hanya boleh menghapus cache yang hilang setelah semua halaman suatu rentang berhasil diambil. Alternatifnya gunakan delta dengan tombstone untuk deleted/cancelled. Uji pembatalan, perubahan jam, halaman data yang belum lengkap, serta konflik 409. Push nantinya dapat memicu fetch, bukan menggantikan validasi data server.</p>
+<p><strong>Kapan ditinjau ulang:</strong> Jika pengurus harus membuat perubahan saat offline atau jumlah data membuat snapshot tidak efisien.</p>
+<h1 id="bagian-14">Daftar pemeriksaan sebelum ADR diterima</h1>
+<ol>
+<li>Pastikan apakah ML Kit dan CRUD REST wajib dari dosen.</li>
+<li>Pilih versi pribadi atau versi bersama sebagai target penilaian.</li>
+<li>Pastikan satu acuan jadwal masjid dan kota uji.</li>
+<li>Periksa SDK serta kompatibilitas plugin, lalu kunci versi aplikasi.</li>
+<li>Buktikan satu alur lengkap di HP: API → cache → notifikasi → edit → pembatalan.</li>
+<li>Catat hasil uji izin ditolak, reboot, force-stop, offline, dan pergantian bulan.</li>
+<li>Ubah status hanya untuk keputusan yang benar-benar dipilih; tandai ADR pengganti bila keputusan berubah.</li>
+</ol>
+<p>Materi rujukan lokal: pertemuan 10 REST API dan JSON Parsing; 11 FutureBuilder dan Error Handling; 12 Scheduling dan Background Task; 13 Data Persistance. Seluruh ADR ini merupakan rancangan; implementasi dan validasi perangkat belum dilakukan.</p>
+</article></main><footer>Rancangan untuk pembelajaran dan acuan implementasi. Gunakan Ctrl+P jika ingin mencetak atau menyimpan sebagai PDF.</footer></body></html>

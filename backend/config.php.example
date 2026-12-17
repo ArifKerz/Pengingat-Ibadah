@@ -1,0 +1,7 @@
+<?php
+// Salin menjadi config.php untuk XAMPP lokal. Jangan unggah kredensial ke hosting.
+return [
+    'dsn' => 'mysql:host=127.0.0.1;port=3306;dbname=pengingat_ibadah;charset=utf8mb4',
+    'username' => 'root',
+    'password' => '',
+];
